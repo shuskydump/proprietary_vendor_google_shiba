@@ -5248,6 +5248,45 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libtinycompress_vendor",
+    owner: "google",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libtinycompress_vendor.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libtinycompress_vendor.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libusf",
     owner: "google",
     strip: {
@@ -7580,7 +7619,7 @@ cc_prebuilt_binary {
                 "aocx-V3-ndk",
                 "libaoc",
                 "libdmabufheap",
-                "libtinycompress",
+                "libtinycompress_vendor",
                 "libaconfig_storage_read_api_cc",
                 "libc++",
                 "libc",
