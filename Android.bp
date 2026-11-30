@@ -394,6 +394,7 @@ android_app_import {
     name: "DevicePersonalizationAiAiPrebuiltPixel2023",
     owner: "google",
     apk: "proprietary/product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2023/DevicePersonalizationAiAiPrebuiltPixel2023.apk",
+    overrides: ["DevicePersonalizationPrebuiltPixel2020"],
     preprocessed: true,
     presigned: true,
     dex_preopt: {
