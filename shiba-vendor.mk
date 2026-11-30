@@ -720,6 +720,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/shiba/proprietary/system_ext/priv-app/EuiccSupportPixel-P23/esim-full-v1.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel-P23/esim-full-v1.img
 
 PRODUCT_PACKAGES += \
+    android.frameworks.stats-V3-ndk_vendor \
     libdmengine \
     libdmjavaplugin \
     com.google.edgetpu_app_service-V6-ndk \
